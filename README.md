@@ -3,6 +3,7 @@ I am an Associate Professor of Monetary Economics at the University of St. Galle
 I am a macroeconomist with broad research interests in international economics, monetary economics and economic growth. My work is mostly in applied theory. I have been awarded a 2025 SNSF Starting Grant (Swiss ERC Starting Grant equivalent) for my work connecting debt dynamics and endogenous productivity growth.
 
 ### News
+- 12/26 New working paper "Diagnostic Expectations in the Foreign Exchange Market" (with Benjamin Born, Gernot Müller and Niklas Schüler)
 - 06/26 "Tariffs and Technological Hegemony" accepted for publication at IMF Economic Review
 - 06/26 New versions of "Fiscal Stagnation" and "Tariffs and Technological Hegemony"
 - 04/26 New working paper "Macroeconomic Policies for AI" (with Luca Fornaro)
@@ -35,6 +36,8 @@ I am a macroeconomist with broad research interests in international economics, 
 *European Economic Review*, 88, September 2016, 42-66 (SI).   <a href="https://www.sciencedirect.com/science/article/abs/pii/S001429211630037X" target="_blank">(Published Version)</a>   
 
 ### Working Papers
+- <a href="BMSW_FX_Expectations_Dec2026.pdf" target="_blank">Diagnostic Expectations in the Foreign Exchange Market</a> (with Benjamin Born, Gernot Müller and Niklas Schüler).  
+*Mimeo*, University of Bonn.   
 - <a href="AIslump_april2026.pdf" target="_blank">Macroeconomic Policies for AI</a> (with Luca Fornaro).  
 *CEPR Discussion Paper*, 21412, April 2026.  <a href="https://cepr.org/publications/dp21412" target="_blank">(CEPR)</a>  <a href="https://cepr.org/voxeu/columns/macroeconomic-policies-ai" target="_blank">(VoxEU)</a>   
 - <a href="ipgith_jan2026.pdf" target="_blank">Industrial Policies, Global Imbalances and Technological Hegemony</a> (with Ambrogio Cesa-Bianchi, Andrea Ferrero and Luca Fornaro).   
